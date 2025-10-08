@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Landing — 클릭해서 시작</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <!--
+    index.html
+    - 메인 이미지 한 장만 보여주는 랜딩 페이지
+    - 이미지를 클릭하면 links.html로 넘어갑니다.
+    - main-image.svg 파일을 /assets/ 폴더에 넣어두었습니다. (원본 이미지로 교체하세요)
+  -->
+  <main class="center-page">
+    <a href="links.html" id="main-link" aria-label="Open links page">
+      <img src="assets/main-image.svg" alt="메인 이미지 — 클릭해서 다음 페이지로 이동" class="main-image">
+    </a>
+    <p class="sr-only">이미지를 클릭하면 링크 페이지로 이동합니다.</p>
+  </main>
+</body>
+</html>
